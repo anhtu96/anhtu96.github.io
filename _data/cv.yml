@@ -35,6 +35,58 @@ cv:
         end_date: 2018
 
     Experience:
+      - company: Google–NTU Collaborative Project
+        position: Research Assistant
+        location: Singapore
+        start_date: 2026-12
+        end_date: Present
+        highlights:
+          - "Exploring cryptographic backdoors to protect model IP on a [Google–NTU collaborative project](https://blog.google/innovation-and-ai/technology/research/partnering-singapore-advance-scientific-discovery/)."
+
+      - company: LangDB
+        position: Research Intern (full-time)
+        location: Singapore
+        start_date: 2025-11
+        end_date: 2026-02
+        highlights:
+          - "Built a synthetic data pipeline for fine-tuning small language models on vLLora, combining topic-tree extraction, persona-driven generation, and document grounding (both source-of-truth and template-based synthesis)."
+          - "Evaluated the pipeline via reinforcement fine-tuning (LLM-as-a-judge) on Qwen3-0.6B and Qwen3-4B across three downstream tasks, improving Qwen3-0.6B across all tasks and Qwen3-4B on complex reasoning."
+
+      - company: BluLeap-AI
+        position: ML Consultant and Team Lead (part-time remote)
+        location: Vietnam
+        start_date: 2025-08
+        end_date: 2025-12
+        highlights:
+          - "Led a team of 5 AI engineers prototyping a personalized wearable AI assistant (similar in concept to Limitless AI Pendant) powered by on-device models."
+          - "Directed development of an in-house on-device speech pipeline combining Whisper-based ASR with speaker diarization."
+
+      - company: CYSREN, Nanyang Technological University
+        position: Project Officer (full-time)
+        location: Singapore
+        start_date: 2021-11
+        end_date: 2023-01
+        highlights:
+          - "Designed countermeasures against spoofing attacks on autonomous-vehicle perception, utilizing multi-camera setup for robust sensor fusion, contributing to the IEEE Computer (2024) paper."
+          - "Developed a data-driven approach to restore degraded watermarks in DNNs, leading to a paper published at IEEE Transactions on Neural Networks and Learning Systems (2025)."
+
+      - company: Viettel High-Technology Industries Corporation
+        position: ML Research Engineer (full-time)
+        location: Vietnam
+        start_date: 2021-04
+        end_date: 2021-10
+        highlights:
+          - "Built text modelling and event extraction models for government-sector applications."
+
+      - company: Robert Bosch Engineering and Business Solutions
+        position: Embedded Software Engineer (full-time)
+        location: Vietnam
+        start_date: 2018-08
+        end_date: 2020-02
+        highlights:
+          - "Developed and executed function tests for automotive ultrasonic sensors."
+
+    Teaching:
       - company: Nanyang Technological University (NTU)
         position: Instructor — Deep Learning Bootcamp
         location: Singapore
